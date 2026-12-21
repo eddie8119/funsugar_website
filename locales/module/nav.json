@@ -17,6 +17,10 @@
           "to": "/siteshot"
         },
         {
+          "label": "SiteEcho",
+          "to": "/siteecho"
+        },
+        {
           "label": "SiteNear",
           "to": "/sitenear"
         },
@@ -55,6 +59,10 @@
           "to": "/siteshot"
         },
         {
+          "label": "SiteEcho",
+          "to": "/siteecho"
+        },
+        {
           "label": "SiteNear",
           "to": "/sitenear"
         },
@@ -91,6 +99,10 @@
         {
           "label": "SiteShot",
           "to": "/siteshot"
+        },
+        {
+          "label": "SiteEcho",
+          "to": "/siteecho"
         },
         {
           "label": "SiteNear",

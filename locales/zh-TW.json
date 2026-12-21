@@ -66,6 +66,7 @@
       "app": "KaiJi",
       "photography": "室內攝影",
       "siteshot": "SiteShot",
+      "siteecho": "SiteEcho",
       "sitenear": "SiteNear",
       "notebook": "Notebook"
     },
@@ -101,6 +102,10 @@
       {
         "label": "SiteShot",
         "to": "/siteshot"
+      },
+      {
+        "label": "SiteEcho",
+        "to": "/siteecho"
       },
       {
         "label": "SiteNear",

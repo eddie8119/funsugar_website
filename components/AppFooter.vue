@@ -112,7 +112,7 @@
         navLinks: [
           { labelKey: "footer.nav.siteshot", href: "/siteshot" },
           { labelKey: "footer.nav.sitenear", href: "/sitenear" },
-
+          { labelKey: "footer.nav.siteecho", href: "/siteecho" },
           {
             labelKey: "footer.nav.app",
             href: BRAND_LINK.website,

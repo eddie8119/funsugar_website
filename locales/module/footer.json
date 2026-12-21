@@ -11,6 +11,7 @@
         "home": "Official Website",
         "photography": "Interior Photography",
         "siteshot": "SiteShot",
+        "siteecho": "SiteEcho",
         "sitenear": "SiteNear",
         "notebook": "Notebook",
         "app": "KaiJi"
@@ -33,6 +34,7 @@
         "app": "KaiJi",
         "photography": "室內攝影",
         "siteshot": "SiteShot",
+        "siteecho": "SiteEcho",
         "sitenear": "SiteNear",
         "notebook": "Notebook"
       },
@@ -53,6 +55,7 @@
         "home": "公式サイト",
         "photography": "室内撮影",
         "siteshot": "SiteShot",
+        "siteecho": "SiteEcho",
         "sitenear": "SiteNear",
         "notebook": "Notebook",
         "app": "KaiJi"

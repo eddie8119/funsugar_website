@@ -40,10 +40,6 @@
               {{ $t("hero.construction.subheading") }}
             </h2>
           </div>
-
-          <p class="text-sm uppercase tracking-[0.4em] text-gray-400">
-            {{ $t("hero.construction.tagline") }}
-          </p>
         </div>
       </div>
 
