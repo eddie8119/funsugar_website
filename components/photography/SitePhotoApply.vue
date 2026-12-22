@@ -66,10 +66,10 @@
           name="plan"
           class="mt-[9px] w-full rounded-none border border-[#d4d4d4] bg-white p-[13px] text-sm"
         >
-          <option value="30 坪以內／12,000 元">
+          <option value="35 坪以內／12,000 元">
             {{ $t("sitephoto.apply.planSmall") }}
           </option>
-          <option value="31–60 坪／18,000 元">
+          <option value="35–60 坪／18,000 元">
             {{ $t("sitephoto.apply.planLarge") }}
           </option>
         </select>
@@ -223,29 +223,18 @@
           "三峽區",
           "淡水區",
           "汐止區",
-          "瑞芳區",
           "土城區",
           "蘆洲區",
           "五股區",
           "泰山區",
           "林口區",
           "深坑區",
-          "石碇區",
-          "坪林區",
-          "三芝區",
-          "石門區",
           "八里區",
-          "平溪區",
-          "雙溪區",
-          "貢寮區",
-          "金山區",
-          "萬里區",
-          "烏來區",
         ],
         submitting: false,
         form: {
           type: "公益攝影",
-          plan: "30 坪以內／12,000 元",
+          plan: "35 坪以內／12,000 元",
           name: "",
           email: "",
           district: "",
@@ -314,7 +303,7 @@
       choosePlan(id) {
         this.form.type = "公益攝影";
         this.form.plan =
-          id === "small" ? "30 坪以內／12,000 元" : "31–60 坪／18,000 元";
+          id === "small" ? "35 坪以內／12,000 元" : "35–60 坪／18,000 元";
       },
     },
   };

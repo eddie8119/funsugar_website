@@ -73,7 +73,7 @@
         "faq": [
           {
             "q": "How is the price calculated?",
-            "a": "There is no photography fee. Donation thresholds depend on size: up to 100 m² NT$12,000 (12 retouched photos), 100–200 m² NT$18,000 (20 retouched photos), paid directly to a charity."
+            "a": "There is no photography fee. Donation thresholds depend on size: up to 115 m² NT$12,000 (12 retouched photos), 115–200 m² NT$18,000 (20 retouched photos), paid directly to a charity."
           },
           {
             "q": "Why don't I pay a photography fee?",
@@ -95,10 +95,10 @@
         "planPrefix": "Plan",
         "items": {
           "small": {
-            "name": "Under 100 m²"
+            "name": "Under 115 m²"
           },
           "large": {
-            "name": "100–200 m²"
+            "name": "115–200 m²"
           }
         },
         "priceNote": "Minimum donation",
@@ -128,8 +128,8 @@
         "typeCharity": "Charity photography",
         "typeCommercial": "Paid commission",
         "planLabel": "Plan",
-        "planSmall": "Under 100 m² / NT$12,000 donation",
-        "planLarge": "100–200 m² / NT$18,000 donation",
+        "planSmall": "Under 115 m² / NT$12,000 donation",
+        "planLarge": "115–200 m² / NT$18,000 donation",
         "nameLabel": "Name",
         "namePlaceholder": "What should I call you?",
         "emailLabel": "Email",
@@ -232,7 +232,7 @@
         "faq": [
           {
             "q": "室內空間攝影價格怎麼計算？",
-            "a": "公益攝影不收攝影服務費，依坪數設有捐款門檻：30 坪以內 NT$12,000（12 張精修照片）、31–60 坪 NT$18,000（20 張精修照片），由委託人直接捐給公益機構。"
+            "a": "公益攝影不收攝影服務費，依坪數設有捐款門檻：35 坪以內 NT$12,000（12 張精修照片）、35–60 坪 NT$18,000（20 張精修照片），由委託人直接捐給公益機構。"
           },
           {
             "q": "為什麼不是支付攝影費？",
@@ -254,10 +254,10 @@
         "planPrefix": "方案",
         "items": {
           "small": {
-            "name": "30 坪以內"
+            "name": "35 坪以內"
           },
           "large": {
-            "name": "31–60 坪"
+            "name": "35–60 坪"
           }
         },
         "priceNote": "公益捐款門檻",
@@ -287,8 +287,8 @@
         "typeCharity": "公益攝影",
         "typeCommercial": "一般付費委託",
         "planLabel": "拍攝方案",
-        "planSmall": "30 坪以內／捐款 12,000 元",
-        "planLarge": "31–60 坪／捐款 18,000 元",
+        "planSmall": "35 坪以內／捐款 12,000 元",
+        "planLarge": "35–60 坪／捐款 18,000 元",
         "nameLabel": "名稱",
         "namePlaceholder": "如何稱呼？",
         "emailLabel": "電子郵件",
@@ -379,10 +379,10 @@
         "planPrefix": "プラン",
         "items": {
           "small": {
-            "name": "30坪以内"
+            "name": "35坪以内"
           },
           "large": {
-            "name": "31–60坪"
+            "name": "35–60坪"
           }
         },
         "priceNote": "寄付の目安金額",
@@ -412,8 +412,8 @@
         "typeCharity": "チャリティ撮影",
         "typeCommercial": "通常依頼（有料）",
         "planLabel": "撮影プラン",
-        "planSmall": "30坪以内／寄付 12,000元",
-        "planLarge": "31–60坪／寄付 18,000元",
+        "planSmall": "35坪以内／寄付 12,000元",
+        "planLarge": "35–60坪／寄付 18,000元",
         "nameLabel": "お名前",
         "namePlaceholder": "お名前・屋号など",
         "emailLabel": "メールアドレス",

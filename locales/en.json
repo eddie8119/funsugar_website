@@ -200,7 +200,7 @@
       "faq": [
         {
           "q": "How is the price calculated?",
-          "a": "There is no photography fee. Donation thresholds depend on size: up to 100 m² NT$12,000 (12 retouched photos), 100–200 m² NT$18,000 (20 retouched photos), paid directly to a charity."
+          "a": "There is no photography fee. Donation thresholds depend on size: up to 115 m² NT$12,000 (12 retouched photos), 115–200 m² NT$18,000 (20 retouched photos), paid directly to a charity."
         },
         {
           "q": "Why don't I pay a photography fee?",
@@ -222,10 +222,10 @@
       "planPrefix": "Plan",
       "items": {
         "small": {
-          "name": "Under 100 m²"
+          "name": "Under 115 m²"
         },
         "large": {
-          "name": "100–200 m²"
+          "name": "115–200 m²"
         }
       },
       "priceNote": "Minimum donation",
@@ -255,8 +255,8 @@
       "typeCharity": "Charity photography",
       "typeCommercial": "Paid commission",
       "planLabel": "Plan",
-      "planSmall": "Under 100 m² / NT$12,000 donation",
-      "planLarge": "100–200 m² / NT$18,000 donation",
+      "planSmall": "Under 115 m² / NT$12,000 donation",
+      "planLarge": "115–200 m² / NT$18,000 donation",
       "nameLabel": "Name",
       "namePlaceholder": "What should I call you?",
       "emailLabel": "Email",

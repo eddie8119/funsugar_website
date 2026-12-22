@@ -188,10 +188,10 @@
       "planPrefix": "プラン",
       "items": {
         "small": {
-          "name": "30坪以内"
+          "name": "35坪以内"
         },
         "large": {
-          "name": "31–60坪"
+          "name": "35–60坪"
         }
       },
       "priceNote": "寄付の目安金額",
@@ -221,8 +221,8 @@
       "typeCharity": "チャリティ撮影",
       "typeCommercial": "通常依頼（有料）",
       "planLabel": "撮影プラン",
-      "planSmall": "30坪以内／寄付 12,000元",
-      "planLarge": "31–60坪／寄付 18,000元",
+      "planSmall": "35坪以内／寄付 12,000元",
+      "planLarge": "35–60坪／寄付 18,000元",
       "nameLabel": "お名前",
       "namePlaceholder": "お名前・屋号など",
       "emailLabel": "メールアドレス",

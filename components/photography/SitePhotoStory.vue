@@ -26,7 +26,12 @@
         >
           <div v-for="key in statKeys" :key="key">
             <strong
-              class="block text-[clamp(22px,2.6vw,40px)] font-black max-[850px]:text-[52px]"
+              class="block font-black"
+              :class="
+                $t(`sitephoto.story.stats.${key}.value`).length > 5
+                  ? 'text-[clamp(18px,2vw,30px)] max-[850px]:text-[40px]'
+                  : 'text-[clamp(22px,2.6vw,40px)] max-[850px]:text-[52px]'
+              "
               >{{ $t(`sitephoto.story.stats.${key}.value`) }}</strong
             ><span class="text-xs text-[#888] max-[850px]:text-base">{{
               $t(`sitephoto.story.stats.${key}.label`)
