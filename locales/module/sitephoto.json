@@ -66,21 +66,22 @@
         "diagram": {
           "logoAlt": "SitePhoto charity photography logo",
           "caption": "Charity Photography",
+          "directDonation": "Direct donation",
           "owner": {
             "title": "Homeowner",
             "text": "Moves into the ideal home and gains everyday happiness."
           },
           "designer": {
             "title": "Designer",
-            "text": "Completes work to be proud of, earning income and more opportunities."
+            "text": "Donates the photography budget to a charity they want to support."
           },
           "sitephoto": {
             "title": "SitePhoto",
-            "text": "Documents the space through photography, extending that happiness further."
+            "text": "Provides shooting and retouching, preserving the designer's finished work."
           },
           "charity": {
             "title": "Charity",
-            "text": "Receives a donation to help people in need."
+            "text": "Receives the donation, supporting people and families in need."
           }
         }
       },
@@ -245,21 +246,22 @@
         "diagram": {
           "logoAlt": "SitePhoto 公益攝影標誌",
           "caption": "公益攝影",
+          "directDonation": "直接捐款",
           "owner": {
             "title": "屋主",
             "text": "住進理想的家，獲得生活的幸福。"
           },
           "designer": {
             "title": "設計師",
-            "text": "完成值得驕傲的作品，獲得收入與更多機會。"
+            "text": "把攝影預算捐給自己想支持的公益團體。"
           },
           "sitephoto": {
             "title": "SitePhoto",
-            "text": "用攝影記錄空間，讓這份幸福延伸到更多地方。"
+            "text": "提供拍攝與修圖，為設計師留下完工作品。"
           },
           "charity": {
             "title": "公益機構",
-            "text": "收到一筆捐款，幫助需要支持的人。"
+            "text": "收下這份捐款，支持需要幫助的人與家庭。"
           }
         }
       },
@@ -415,21 +417,22 @@
         "diagram": {
           "logoAlt": "SitePhoto 公益撮影ロゴ",
           "caption": "公益撮影",
+          "directDonation": "直接寄付",
           "owner": {
             "title": "オーナー",
             "text": "理想の家に住み、暮らしの幸せを手に入れる。"
           },
           "designer": {
             "title": "デザイナー",
-            "text": "誇れる作品を完成させ、収入とさらなる機会を得る。"
+            "text": "撮影予算を、支援したい公益団体へ寄付する。"
           },
           "sitephoto": {
             "title": "SitePhoto",
-            "text": "撮影で空間を記録し、その幸せをもっと多くの場所へ届ける。"
+            "text": "撮影とレタッチを提供し、デザイナーの完工作品を残す。"
           },
           "charity": {
             "title": "公益団体",
-            "text": "寄付を受け取り、支援を必要としている人を助ける。"
+            "text": "寄付を受け取り、支援を必要とする人や家族を助ける。"
           }
         }
       },

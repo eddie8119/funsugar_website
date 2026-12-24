@@ -193,21 +193,22 @@
       "diagram": {
         "logoAlt": "SitePhoto charity photography logo",
         "caption": "Charity Photography",
+        "directDonation": "Direct donation",
         "owner": {
           "title": "Homeowner",
           "text": "Moves into the ideal home and gains everyday happiness."
         },
         "designer": {
           "title": "Designer",
-          "text": "Completes work to be proud of, earning income and more opportunities."
+          "text": "Donates the photography budget to a charity they want to support."
         },
         "sitephoto": {
           "title": "SitePhoto",
-          "text": "Documents the space through photography, extending that happiness further."
+          "text": "Provides shooting and retouching, preserving the designer's finished work."
         },
         "charity": {
           "title": "Charity",
-          "text": "Receives a donation to help people in need."
+          "text": "Receives the donation, supporting people and families in need."
         }
       }
     },

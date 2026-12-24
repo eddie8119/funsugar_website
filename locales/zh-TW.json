@@ -193,21 +193,22 @@
       "diagram": {
         "logoAlt": "SitePhoto 公益攝影標誌",
         "caption": "公益攝影",
+        "directDonation": "直接捐款",
         "owner": {
           "title": "屋主",
           "text": "住進理想的家，獲得生活的幸福。"
         },
         "designer": {
           "title": "設計師",
-          "text": "完成值得驕傲的作品，獲得收入與更多機會。"
+          "text": "把攝影預算捐給自己想支持的公益團體。"
         },
         "sitephoto": {
           "title": "SitePhoto",
-          "text": "用攝影記錄空間，讓這份幸福延伸到更多地方。"
+          "text": "提供拍攝與修圖，為設計師留下完工作品。"
         },
         "charity": {
           "title": "公益機構",
-          "text": "收到一筆捐款，幫助需要支持的人。"
+          "text": "收下這份捐款，支持需要幫助的人與家庭。"
         }
       }
     },
