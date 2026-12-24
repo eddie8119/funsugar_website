@@ -127,29 +127,6 @@
             href: `mailto:${BRAND_LINK.email}`,
           },
         ],
-        socialLinks: [
-          {
-            label: "YouTube",
-            href: BRAND_LINK.youtube,
-            icon: "youtube",
-          },
-          {
-            label: "Instagram",
-            href: BRAND_LINK.instagramKaiji,
-            icon: "instagram",
-          },
-
-          {
-            label: "Behance",
-            href: BRAND_LINK.behance,
-            icon: "behance",
-          },
-          {
-            label: "LINE",
-            href: BRAND_LINK.line,
-            icon: "line",
-          },
-        ],
         iconSources: {
           instagram: InstagramIcon,
           youtube: YoutubeIcon,
@@ -157,6 +134,48 @@
           behance: BehanceIcon,
         },
       };
+    },
+    computed: {
+      instagramHref() {
+        const path = this.$route.path;
+        if (path.startsWith("/sitephoto")) {
+          return BRAND_LINK.instagram.sitephoto;
+        }
+        if (path.startsWith("/siteshot")) {
+          return BRAND_LINK.instagram.siteshot;
+        }
+        if (path.startsWith("/sitenear")) {
+          return BRAND_LINK.instagram.sitenear;
+        }
+        if (path === "/" || path.startsWith("/application")) {
+          return BRAND_LINK.instagram.kaiji;
+        }
+        return BRAND_LINK.instagram.default;
+      },
+      socialLinks() {
+        return [
+          {
+            label: "YouTube",
+            href: BRAND_LINK.youtube,
+            icon: "youtube",
+          },
+          {
+            label: "Instagram",
+            href: this.instagramHref,
+            icon: "instagram",
+          },
+          {
+            label: "Behance",
+            href: BRAND_LINK.behance,
+            icon: "behance",
+          },
+          // {
+          //   label: "LINE",
+          //   href: BRAND_LINK.line,
+          //   icon: "line",
+          // },
+        ];
+      },
     },
   };
 </script>

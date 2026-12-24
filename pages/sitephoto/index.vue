@@ -75,7 +75,7 @@
                 "@type": "Organization",
                 name: "方生糖",
                 url: `${baseUrl}/`,
-                sameAs: [BRAND_LINK.instagram, BRAND_LINK.behance],
+                sameAs: [BRAND_LINK.instagram.sitephoto, BRAND_LINK.behance],
               },
             },
           },

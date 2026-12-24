@@ -108,7 +108,7 @@ export default {
           name: "方生糖",
           url: WEBSITE_URL,
           logo: FAVICON,
-          sameAs: [BRAND_LINK.instagram, BRAND_LINK.behance],
+          sameAs: [BRAND_LINK.instagram.default, BRAND_LINK.behance],
           description:
             "KaiJi 開工大吉與室內攝影服務，協助設計師管理工地的利器。",
           contactPoint: {
