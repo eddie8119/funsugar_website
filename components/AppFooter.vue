@@ -1,32 +1,7 @@
 <template>
   <footer class="bg-black px-4 pt-16 text-white">
     <div class="dh-container space-y-16">
-      <div class="grid grid-cols-1 gap-10 md:grid-cols-4">
-        <section class="text-center md:text-left">
-          <h4 class="mb-3 text-sm font-bold text-[#A3A3A3]">
-            {{ $t("footer.contactTitle") }}
-          </h4>
-          <address class="space-y-1 text-base not-italic text-gray-300">
-            <p
-              v-for="detail in contactDetails"
-              :key="detail.labelKey"
-              class="flex flex-col text-sm"
-            >
-              <span class="text-xs uppercase tracking-[0.3em] text-gray-500">
-                {{ $t(detail.labelKey) }}
-              </span>
-              <a
-                v-if="detail.href"
-                :href="detail.href"
-                class="font-semibold transition hover:text-yellow-500"
-              >
-                {{ detail.value }}
-              </a>
-              <span v-else>{{ detail.value }}</span>
-            </p>
-          </address>
-        </section>
-
+      <div class="grid grid-cols-1 gap-10 md:ml-auto md:w-3/4 md:grid-cols-3">
         <nav class="text-center md:text-left" aria-label="Footer navigation">
           <h4 class="mb-3 text-sm font-bold text-[#A3A3A3]">
             {{ $t("footer.navigationTitle") }}
@@ -119,13 +94,6 @@
           },
           { labelKey: "footer.nav.notebook", href: "/notebook" },
           { labelKey: "footer.nav.photography", href: "/sitephoto" },
-        ],
-        contactDetails: [
-          {
-            labelKey: "footer.contact.email",
-            value: BRAND_LINK.email,
-            href: `mailto:${BRAND_LINK.email}`,
-          },
         ],
         iconSources: {
           instagram: InstagramIcon,
