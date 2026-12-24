@@ -47,7 +47,7 @@
         "stats": {
           "shoots": {
             "value": "15",
-            "label": "Shoots per year"
+            "label": "Shoot slots per year"
           },
           "donation": {
             "value": "NT$180K",
@@ -62,7 +62,27 @@
         "p2": "I kept wondering — could this happiness reach a little further?",
         "p3": "So this project was born: designers donate the photography budget to a charity, and I do the shooting.",
         "p4": "So that finishing one home can do a little good for many more people.",
-        "closing": "You donate, I photograph — a home's happiness keeps flowing."
+        "closing": "You donate, I photograph — a home's happiness keeps flowing.",
+        "diagram": {
+          "logoAlt": "SitePhoto charity photography logo",
+          "caption": "Charity Photography",
+          "owner": {
+            "title": "Homeowner",
+            "text": "Moves into the ideal home and gains everyday happiness."
+          },
+          "designer": {
+            "title": "Designer",
+            "text": "Completes work to be proud of, earning income and more opportunities."
+          },
+          "sitephoto": {
+            "title": "SitePhoto",
+            "text": "Documents the space through photography, extending that happiness further."
+          },
+          "charity": {
+            "title": "Charity",
+            "text": "Receives a donation to help people in need."
+          }
+        }
       },
       "plans": {
         "kicker": "03 / Plans",
@@ -77,7 +97,7 @@
           },
           {
             "q": "Why don't I pay a photography fee?",
-            "a": "Designers donate their photography budget to a charity and I provide the shoot. The money never passes through SitePhoto."
+            "a": "Designers donate their photography budget directly to a charity, and I provide the shoot. The money never passes through SitePhoto."
           },
           {
             "q": "Which areas can I book?",
@@ -206,7 +226,7 @@
         "stats": {
           "shoots": {
             "value": "15",
-            "label": "年度拍攝目標／案"
+            "label": "年度拍攝名額／案"
           },
           "donation": {
             "value": "18萬",
@@ -221,7 +241,27 @@
         "p2": "我一直在想，這份幸福能不能繼續向外延伸？",
         "p3": "於是有了這個計畫：由設計師將攝影預算捐給公益機構，我則負責拍攝。",
         "p4": "讓一個家的完成，也能為更多人帶來一點好事。",
-        "closing": "你捐款，我拍照。讓家的幸福，繼續流動。"
+        "closing": "你捐款，我拍照。讓家的幸福，繼續流動。",
+        "diagram": {
+          "logoAlt": "SitePhoto 公益攝影標誌",
+          "caption": "公益攝影",
+          "owner": {
+            "title": "屋主",
+            "text": "住進理想的家，獲得生活的幸福。"
+          },
+          "designer": {
+            "title": "設計師",
+            "text": "完成值得驕傲的作品，獲得收入與更多機會。"
+          },
+          "sitephoto": {
+            "title": "SitePhoto",
+            "text": "用攝影記錄空間，讓這份幸福延伸到更多地方。"
+          },
+          "charity": {
+            "title": "公益機構",
+            "text": "收到一筆捐款，幫助需要支持的人。"
+          }
+        }
       },
       "plans": {
         "kicker": "03 / 攝影方案",
@@ -236,7 +276,7 @@
           },
           {
             "q": "為什麼不是支付攝影費？",
-            "a": "這是一項公益攝影計畫：設計師將攝影預算直接捐給公益機構，我則提供拍攝服務，款項不經過 SitePhoto。"
+            "a": "設計師將攝影預算直接捐給公益機構，我則提供拍攝服務，款項不經過 SitePhoto。"
           },
           {
             "q": "台北哪些區域可以預約？",
@@ -356,7 +396,7 @@
         "stats": {
           "shoots": {
             "value": "15",
-            "label": "年間撮影目標／件"
+            "label": "年間撮影枠／件"
           },
           "donation": {
             "value": "18万",
@@ -371,7 +411,27 @@
         "p2": "この幸せを、もっと外へ広げられないだろうか——そう考え続けていました。",
         "p3": "そこで生まれたのがこの企画です。デザイナーは撮影予算を公益団体へ寄付し、私が撮影を担当します。",
         "p4": "一つの家の完成が、より多くの人の小さな良いことになりますように。",
-        "closing": "あなたが寄付し、私が撮る。住まいの幸せを、これからも循環させていく。"
+        "closing": "あなたが寄付し、私が撮る。住まいの幸せを、これからも循環させていく。",
+        "diagram": {
+          "logoAlt": "SitePhoto 公益撮影ロゴ",
+          "caption": "公益撮影",
+          "owner": {
+            "title": "オーナー",
+            "text": "理想の家に住み、暮らしの幸せを手に入れる。"
+          },
+          "designer": {
+            "title": "デザイナー",
+            "text": "誇れる作品を完成させ、収入とさらなる機会を得る。"
+          },
+          "sitephoto": {
+            "title": "SitePhoto",
+            "text": "撮影で空間を記録し、その幸せをもっと多くの場所へ届ける。"
+          },
+          "charity": {
+            "title": "公益団体",
+            "text": "寄付を受け取り、支援を必要としている人を助ける。"
+          }
+        }
       },
       "plans": {
         "kicker": "03 / 撮影プラン",

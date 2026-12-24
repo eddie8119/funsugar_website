@@ -36,7 +36,8 @@
       <p class="hidden">
         <label>請勿填寫：<input name="bot-field" /></label>
       </p>
-      <label class="block text-[13px] font-bold"
+      <!-- 將form.type 的欄位改成不用送出表單 -->
+      <!-- <label class="block text-[13px] font-bold"
         >{{ $t("sitephoto.apply.typeLabel") }}
         <div class="mt-3 flex flex-wrap gap-6">
           <label class="font-normal"
@@ -58,7 +59,7 @@
             {{ $t("sitephoto.apply.typeCommercial") }}</label
           >
         </div>
-      </label>
+      </label> -->
       <label v-if="form.type === '公益攝影'" class="block text-[13px] font-bold"
         >{{ $t("sitephoto.apply.planLabel") }}
         <select

@@ -174,7 +174,7 @@
       "stats": {
         "shoots": {
           "value": "15",
-          "label": "Shoots per year"
+          "label": "Shoot slots per year"
         },
         "donation": {
           "value": "NT$180K",
@@ -189,7 +189,27 @@
       "p2": "I kept wondering — could this happiness reach a little further?",
       "p3": "So this project was born: designers donate the photography budget to a charity, and I do the shooting.",
       "p4": "So that finishing one home can do a little good for many more people.",
-      "closing": "You donate, I photograph — a home's happiness keeps flowing."
+      "closing": "You donate, I photograph — a home's happiness keeps flowing.",
+      "diagram": {
+        "logoAlt": "SitePhoto charity photography logo",
+        "caption": "Charity Photography",
+        "owner": {
+          "title": "Homeowner",
+          "text": "Moves into the ideal home and gains everyday happiness."
+        },
+        "designer": {
+          "title": "Designer",
+          "text": "Completes work to be proud of, earning income and more opportunities."
+        },
+        "sitephoto": {
+          "title": "SitePhoto",
+          "text": "Documents the space through photography, extending that happiness further."
+        },
+        "charity": {
+          "title": "Charity",
+          "text": "Receives a donation to help people in need."
+        }
+      }
     },
     "plans": {
       "kicker": "03 / Plans",
@@ -204,7 +224,7 @@
         },
         {
           "q": "Why don't I pay a photography fee?",
-          "a": "Designers donate their photography budget to a charity and I provide the shoot. The money never passes through SitePhoto."
+          "a": "Designers donate their photography budget directly to a charity, and I provide the shoot. The money never passes through SitePhoto."
         },
         {
           "q": "Which areas can I book?",

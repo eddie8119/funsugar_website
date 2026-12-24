@@ -22,7 +22,7 @@
           }}
         </h2>
         <div
-          class="my-[60px] grid grid-cols-3 gap-[15px] max-[850px]:order-1 max-[850px]:my-[35px] max-[850px]:grid-cols-1 max-[850px]:gap-[30px] max-[850px]:text-center"
+          class="mb-[60px] flex gap-[50px] max-[850px]:order-1 max-[850px]:my-[35px] max-[850px]:flex-col max-[850px]:items-center max-[850px]:gap-[30px] max-[850px]:text-center"
         >
           <div v-for="key in statKeys" :key="key">
             <strong
@@ -38,25 +38,29 @@
             }}</span>
           </div>
         </div>
+        <div class="text-base leading-loose text-[#555]">
+          <p class="mb-[14px]">{{ $t("sitephoto.story.p1") }}</p>
+          <p class="mb-[14px]">{{ $t("sitephoto.story.p2") }}</p>
+          <p class="mb-[14px]">
+            {{ $t("sitephoto.story.p3") }}
+          </p>
+          <p class="mb-[14px]">{{ $t("sitephoto.story.p4") }}</p>
+          <b class="text-[#222]">{{ $t("sitephoto.story.closing") }}</b>
+        </div>
       </div>
-      <div class="text-base leading-loose text-[#555]">
-        <p class="mb-[14px]">{{ $t("sitephoto.story.p1") }}</p>
-        <p class="mb-[14px]">{{ $t("sitephoto.story.p2") }}</p>
-        <p class="mb-[14px]">
-          {{ $t("sitephoto.story.p3") }}
-        </p>
-        <p class="mb-[14px]">{{ $t("sitephoto.story.p4") }}</p>
-        <b class="text-[#222]">{{ $t("sitephoto.story.closing") }}</b>
-      </div>
+      <SitePhotoConceptDiagram class="self-center" />
     </div>
   </section>
 </template>
 
 <script>
+  import SitePhotoConceptDiagram from "@/components/photography/SitePhotoConceptDiagram.vue";
+
   export default {
+    components: { SitePhotoConceptDiagram },
     data() {
       return {
-        statKeys: ["shoots", "donation", "direct"],
+        statKeys: ["shoots", "direct"],
       };
     },
   };
